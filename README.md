@@ -1,108 +1,51 @@
-# ORLIX CORE
+# ORLIX CORE — Public Architecture & Development Notes
 
-ORLIX CORE is the private intelligence foundation behind ORLIX AI Digital Employees.
+Public documentation repository for the proprietary ORLIX CORE system.
 
-ORLIX is building a **Living Digital Enterprise** where humans remain in control while AI Digital Employees support planning, execution, monitoring, communication, memory, and operations.
+## Company positioning
+PT ORLIX TEKNOLOGI INDONESIA builds technology solutions for all industries. ORLIX CORE is the company's internal AI operating infrastructure, not a product for sale.
 
-> This repository contains public documentation and portfolio materials only.
-> The ORLIX CORE production source code, credentials, private memory, internal prompts, and infrastructure configuration remain private.
+## What this repository contains
+- Public architecture summaries.
+- Li Wei's public AI Employee identity profile.
+- High-level development direction and status notes.
+- Public security-boundary and human-control explanations.
+- Non-sensitive research and portfolio documentation.
 
-## Project Status — September 2026
+## What it does not contain
+Production source code, secrets, credentials, private conversations, internal prompts, employee access policies, databases, backups, and production infrastructure configuration remain in private repositories and systems.
 
-ORLIX CORE is under active private development.
-
-### Current production foundation
-
-- Li Wei digital identity and runtime
-- Founder Command Center interface
-- Protected Founder Command Center and internal APIs
-- Structured task planning
-- Permission-based execution
-- Human approval workflow
-- Read-only tool execution
-- Controlled write-tool execution
-- Approved task executor
-- Secure Git workflows
-- Cloud-safe repository observation
-
-### Persistent Memory — Verification in Progress
-
-A persistent PostgreSQL memory backend is currently being verified in private development.
-
-Completed engineering verification includes:
-
-- PostgreSQL 15 and PostgreSQL 18 CI coverage
-- full regression suite: 58 tests passed per PostgreSQL job
-- repeated database initialization
-- registry upsert behavior
-- conversation history ordering and limits
-- session isolation
-- database credential/failure handling and transaction rollback
-- activation UUID/time/status persistence across fresh application containers
-- rejection of unsupported non-empty DATABASE_URL values
-- SQLite backup-helper validation on synthetic test data
-
-This work is **not yet described as production-complete**. The private implementation remains in draft while live backup/restore, migration rehearsal, Railway cutover, container replacement, and outage/recovery verification are completed.
-
-### Cloud AI Provider — Draft
-
-A cloud-capable AI provider adapter is also under private development. It preserves local-model support while preparing ORLIX CORE for optional cloud inference. Production cloud credentials and protected live chat validation remain pending.
-
-### ORLIX Collective Intelligence (OCI) — Research
-
-OCI v0.1 is an isolated research prototype exploring collective-intelligence mechanisms and fault-injection simulation. It is a research harness only; no AGI, novelty, or real-world performance claim is made.
-
-## Li Wei
-
-Li Wei is the first AI Digital Employee developed inside ORLIX.
-
+## Li Wei — first ORLIX AI Employee
 | Field | Value |
 |---|---|
-| Official Name | Li Wei |
-| Employee ID | ORX-AI-000001 |
+| Name | Li Wei |
+| Employee ID | `ORX-AI-000001` |
 | Position | Chief AI Officer |
 | Department | Executive Intelligence Division |
-| Generation | Generation I |
 | System | ORLIX CORE |
-| Current Direction | Persistent, memory-enabled digital employee |
+| Generation | Generation I |
 
-Li Wei is designed to receive structured instructions, support planning and execution, operate through controlled tools, retain organizational context, and work under human authority.
+Li Wei is a digital employee identity, not a biological person or independent legal person. High-impact actions remain under human control.
 
-## Development Direction
+## Development status
+**Public documentation / active private engineering.** The previously recorded project status and PostgreSQL verification notes are historical engineering notes, not a live December 2026 production certification. Consult the private [orlix-core-ai repository](https://github.com/kairaio/orlix-core-ai) and current deployment evidence for implementation status.
 
-The next memory milestone is to move beyond basic persistence toward a structured continual-memory architecture:
+## Architecture direction
+- Internal AI runtime and task coordination.
+- Employee identity and department registry.
+- Least-privilege permissions and approval workflow.
+- Human-supervised execution.
+- Persistent memory with verified backup and recovery.
+- Auditability and operational monitoring.
 
-`Persistent Memory → Retrieval → Episodic/Semantic Memory → Reflection → Consolidation → Experience Replay → Cognitive Loop`
+These are capability areas and development targets. Do not claim AGI or production completion without specific verification.
 
-These are development targets, not claims of completed AGI capabilities.
-
-## Human Authority
-
-ORLIX CORE is designed around human control. High-impact actions remain subject to permissions and approval workflows, and final company authority remains with authorized human leadership.
-
-## Security Notice
-
-This public repository intentionally excludes:
-
-- ORLIX CORE production source code
-- API keys, tokens, and credentials
-- private conversations and memory databases
-- internal prompts
-- detailed permission policies
-- approval-state data
-- production environment variables
-- private infrastructure and backup data
-
-## Public vs Private Repositories
-
-**Public:** `kairaio/orlix-core-public` — portfolio, architecture summaries, research status, and public development documentation.
-
-**Private:** ORLIX CORE production repository — implementation, tests, internal configuration, memory systems, and operational security controls.
+## Related repositories
+- [Private ORLIX CORE implementation](https://github.com/kairaio/orlix-core-ai)
+- [ORLIX company operations and website](https://github.com/kairaio/orlix-company-private)
 
 ## Website
-
 https://orlix.tech
 
-## License
-
-ORLIX public documentation is provided for portfolio and informational purposes only.
+## Publication rule
+Only publish non-sensitive information that accurately reflects the verified state of the private implementation.
